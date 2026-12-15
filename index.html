@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050505">
+<meta name="description" content="NEXORA VISUALS — новый визуальный опыт Minecraft. Выбери установщик или скачай мод отдельно.">
+<title>NEXORA VISUALS — Enter the next visual</title>
+<link rel="icon" href="assets/nexra-icon.webp">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#050505;--panel:#101010;--muted:#929292;--line:#252525;--white:#f5f5f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 50% 5%,#26262655,transparent 42%),linear-gradient(90deg,transparent 49.9%,#ffffff08 50%,transparent 50.1%)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+.brand{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:800;letter-spacing:.18em}.brand img{width:37px;height:37px;object-fit:cover;border-radius:11px}
+.navlinks{display:flex;gap:30px;color:#aaa;font-size:12px}.navlinks a:hover{color:white}.navright{font:11px 'DM Mono';color:#888;letter-spacing:.08em}
+.hero{min-height:690px;display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:30px;padding:70px 0 90px}
+.eyebrow{font:11px 'DM Mono';letter-spacing:.22em;color:#aaa;display:flex;align-items:center;gap:10px}.dot{width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 14px white}
+h1{font-size:clamp(54px,8vw,104px);line-height:.91;letter-spacing:-.085em;margin:28px 0 24px;font-weight:800}h1 span{color:#777}
+.lead{max-width:510px;color:#aaa;font-size:16px;line-height:1.8}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:16px 21px;border-radius:8px;font-size:12px;font-weight:800;letter-spacing:.04em;transition:.2s;border:1px solid #444}
+.btn.primary{background:#f3f3f3;color:#080808;border-color:#f3f3f3}.btn.secondary{background:#111;color:#eee}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px #ffffff18}
+.micro{font:10px 'DM Mono';color:#666;margin-top:19px;letter-spacing:.07em}
+.art{position:relative;display:grid;place-items:center;min-height:480px}.orb{position:absolute;width:min(440px,90%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 28%,#ffffff22,transparent 26%),radial-gradient(circle,#7772 0%,#111 55%,#050505 70%);filter:blur(1px)}
+.art img{position:relative;width:min(430px,90%);filter:drop-shadow(0 25px 55px #ffffff25);animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-13px) rotate(1deg)}}
+.ring{position:absolute;width:470px;height:470px;border:1px solid #ffffff13;border-radius:50%;transform:scaleY(.28) rotate(-23deg)}
+.arttag{position:absolute;bottom:28px;right:4%;font:10px 'DM Mono';color:#777;letter-spacing:.15em}
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;overflow:hidden;color:#777;font:10px 'DM Mono';letter-spacing:.2em;white-space:nowrap}
+.strip span{padding:0 28px}.strip b{color:#ddd;font-weight:400}
+.section{padding:105px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:38px}
+.kicker{font:10px 'DM Mono';color:#777;letter-spacing:.2em}.section h2{font-size:clamp(34px,5vw,58px);letter-spacing:-.06em;line-height:1;margin:13px 0 0}.sectionhead p{max-width:360px;color:#888;font-size:13px;line-height:1.8;margin:0}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.feature{background:linear-gradient(145deg,#151515,#0a0a0a);border:1px solid #292929;border-radius:12px;padding:27px;min-height:195px;position:relative;overflow:hidden}
+.feature:after{content:"";position:absolute;width:140px;height:140px;border:1px solid #ffffff0b;border-radius:50%;right:-65px;bottom:-80px}
+.fnum{font:10px 'DM Mono';color:#666}.feature h3{font-size:17px;margin:36px 0 9px}.feature p{font-size:12px;line-height:1.8;color:#888;margin:0}
+.downloads{background:#0b0b0b;border-top:1px solid #242424;border-bottom:1px solid #242424}
+.downloadgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.downloadcard{border:1px solid #303030;background:linear-gradient(145deg,#151515,#0a0a0a);border-radius:13px;padding:30px;display:flex;flex-direction:column;min-height:310px}
+.cardtop{display:flex;justify-content:space-between;align-items:center}.fileicon{width:43px;height:43px;border-radius:11px;background:#242424;display:grid;place-items:center;font:17px 'DM Mono'}
+.pill{font:9px 'DM Mono';border:1px solid #414141;border-radius:99px;padding:7px 10px;color:#aaa;letter-spacing:.08em}
+.downloadcard h3{font-size:24px;letter-spacing:-.04em;margin:27px 0 8px}.downloadcard p{font-size:12px;line-height:1.8;color:#888;max-width:390px;margin:0}
+.meta{display:flex;gap:18px;flex-wrap:wrap;margin:20px 0 24px;color:#777;font:10px 'DM Mono'}.downloadcard .btn{margin-top:auto;align-self:flex-start}
+.notice{color:#777;font-size:11px;line-height:1.8;margin-top:18px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:42px}.step{border-top:1px solid #333;padding-top:18px}.step strong{font:11px 'DM Mono';color:#777}.step h3{font-size:16px;margin:20px 0 8px}.step p{font-size:12px;color:#888;line-height:1.8;margin:0}
+.cta{border:1px solid #333;border-radius:14px;padding:60px 30px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#ffffff13,transparent 65%),#0b0b0b}
+.cta h2{font-size:clamp(34px,6vw,65px);letter-spacing:-.07em;margin:17px 0}.cta p{color:#999;font-size:13px;line-height:1.8;max-width:520px;margin:0 auto 25px}
+footer{padding:28px 0;border-top:1px solid #222;margin-top:90px;display:flex;justify-content:space-between;gap:20px;color:#666;font:10px 'DM Mono';letter-spacing:.08em}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0 45px}.art{min-height:350px}.art img{width:min(330px,80%)}.ring{width:350px;height:350px}.sectionhead{display:block}.sectionhead p{margin-top:20px}.features{grid-template-columns:1fr 1fr}.navlinks{gap:14px}.navright{display:none}}
+@media(max-width:560px){.wrap{width:calc(100% - 32px)}nav{height:70px}.navlinks{font-size:10px;gap:12px}.brand{font-size:11px;letter-spacing:.12em}.brand img{width:32px;height:32px}.hero{min-height:0}h1{font-size:60px}.lead{font-size:14px}.art{min-height:300px}.features,.downloadgrid,.steps{grid-template-columns:1fr}.section{padding:75px 0}.downloadcard{min-height:290px}footer{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+ <a class="brand" href="#"><img src="assets/nexra-icon.webp" alt="NEXORA emblem"> NEXORA VISUALS</a>
+ <div class="navlinks"><a href="#about">О проекте</a><a href="#features">Возможности</a><a href="#downloads">Скачать</a></div>
+ <div class="navright">VISUAL EXPERIENCE / 01</div>
+</nav>
+<main>
+<section class="hero">
+ <div>
+  <div class="eyebrow"><i class="dot"></i> A NEW WAY TO SEE MINECRAFT</div>
+  <h1>SEE<br><span>BEYOND.</span></h1>
+  <p class="lead">NEXORA VISUALS — твой следующий визуальный опыт в Minecraft. Чистая эстетика, внимание к деталям и собственный стиль. Твой мир — твои правила.</p>
+  <div class="actions"><a class="btn primary" href="#downloads">СКАЧАТЬ NEXORA <span>↗</span></a><a class="btn secondary" href="#about">УЗНАТЬ БОЛЬШЕ <span>↓</span></a></div>
+  <div class="micro">MINECRAFT 1.21.11 · FABRIC · NEXRA 1.0.2</div>
+ </div>
+ <div class="art"><div class="orb"></div><div class="ring"></div><img src="assets/nexra-icon.webp" alt="Стеклянная эмблема NEXORA"><div class="arttag">N / VISUAL DIVISION</div></div>
+</section>
+</main>
+</div>
+<div class="strip"><span><b>NEXORA VISUALS</b></span> ✦ <span>BUILT FOR YOUR WORLD</span> ✦ <span>VISUAL IDENTITY</span> ✦ <span><b>ENTER THE NEXT</b></span> ✦ <span>BUILT FOR YOUR WORLD</span> ✦</div>
+<div class="wrap">
+<section class="section" id="about">
+ <div class="sectionhead"><div><div class="kicker">01 / THE PROJECT</div><h2>ТВОЙ МИР.<br>НОВЫЙ ВЗГЛЯД.</h2></div><p>NEXORA создана для тех, кому важны атмосфера и визуальная составляющая игры. Это не просто ещё один файл в папке mods — это отдельный стиль.</p></div>
+ <div class="features" id="features">
+  <article class="feature"><div class="fnum">01 — VISUAL IDENTITY</div><h3>Свой характер</h3><p>Минималистичная чёрно-белая эстетика и узнаваемая визуальная подача NEXORA.</p></article>
+  <article class="feature"><div class="fnum">02 — IN-GAME</div><h3>Внутри Minecraft</h3><p>Визуальный клиент для Minecraft. Установи мод и исследуй его возможности в игре.</p></article>
+  <article class="feature"><div class="fnum">03 — YOUR CHOICE</div><h3>Два способа установки</h3><p>Используй отдельный установщик или скачай JAR-файл мода самостоятельно.</p></article>
+ </div>
+</section>
+</div>
+<section class="section downloads" id="downloads"><div class="wrap">
+ <div class="sectionhead"><div><div class="kicker">02 / DOWNLOAD CENTER</div><h2>ВЫБИРАЙ СВОЙ<br>ПУТЬ.</h2></div><p>Все файлы доступны отдельно. Выбери установщик или JAR-мод — в зависимости от того, как тебе удобнее.</p></div>
+ <div class="downloadgrid">
+  <article class="downloadcard"><div class="cardtop"><div class="fileicon">EXE</div><span class="pill">WINDOWS INSTALLER</span></div><h3>Nexra Visuals Setup</h3><p>Установщик NEXRA VISUALS для Windows. Запусти файл и следуй инструкциям установщика.</p><div class="meta"><span>VERSION 1.0.0</span><span>241.3 MB</span><span>.EXE</span></div><a class="btn primary" href="downloads/Nexra-Visuals-Setup-1.0.0.exe" download>СКАЧАТЬ EXE <span>↓</span></a></article>
+  <article class="downloadcard"><div class="cardtop"><div class="fileicon">JAR</div><span class="pill">FABRIC MOD</span></div><h3>Nexra Visuals Mod</h3><p>Отдельный файл мода для ручной установки в папку mods. Для Minecraft 1.21.11 и Fabric.</p><div class="meta"><span>VERSION 1.0.2</span><span>160.3 MB</span><span>.JAR</span></div><a class="btn secondary" href="downloads/Nexra-1.0.2.jar" download>СКАЧАТЬ MOD <span>↓</span></a></article>
+ </div>
+ <p class="notice">Перед запуском EXE убедись, что доверяешь источнику файла. Windows SmartScreen или антивирус могут проверять неизвестные установщики. Не отключай защиту Windows ради установки.</p>
+</div></section>
+<div class="wrap">
+<section class="section">
+ <div class="kicker">03 / GET STARTED</div><h2 style="font-size:clamp(34px,5vw,58px);letter-spacing:-.06em;margin:13px 0 0">ТРИ ШАГА ДО ИГРЫ.</h2>
+ <div class="steps"><div class="step"><strong>STEP / 01</strong><h3>Выбери загрузку</h3><p>Скачай Windows-установщик или JAR-файл мода отдельно.</p></div><div class="step"><strong>STEP / 02</strong><h3>Подготовь Minecraft</h3><p>Для отдельного JAR нужны Minecraft 1.21.11, Fabric Loader 0.19.3+ и Java 21+.</p></div><div class="step"><strong>STEP / 03</strong><h3>Встречаемся в игре</h3><p>Запускай Minecraft с нужным профилем и открывай для себя NEXRA VISUALS.</p></div></div>
+</section>
+<section class="cta"><div class="kicker">YOUR NEXT WORLD STARTS HERE</div><h2>NEXORA ЖДЁТ ТЕБЯ<br>НА FUNTIME.</h2><p>Залетай в игру, собирай свой стиль и увидимся в мире Minecraft. До встречи на FunTime!</p><a class="btn primary" href="#downloads">ПОЛУЧИТЬ NEXORA <span>↗</span></a></section>
+<footer><span>© 2026 NEXORA VISUALS</span><span>MADE FOR THE NEXT VISUAL EXPERIENCE</span><span>MINECRAFT IS A TRADEMARK OF MOJANG</span></footer>
+</div>
+</body></html>
